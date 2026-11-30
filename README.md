@@ -32,7 +32,7 @@ Should say 15 months
 In Claude Code:
 
 ```
-/plugin marketplace add JoodasCode/okaytosend-claude
+/plugin marketplace add JoodasCode/okaytosend-plugin
 /plugin install okaytosend@okaytosend
 ```
 
