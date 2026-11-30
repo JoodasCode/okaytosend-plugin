@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "okaytosend",
+  "owner": { "name": "Okaytosend", "url": "https://okaytosend.com" },
+  "description": "Okaytosend for Claude Code and Cowork.",
+  "plugins": [
+    {
+      "name": "okaytosend",
+      "source": "./",
+      "description": "Check every marketing email before it sends, against built-in rules and your company's own documents.",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "okaytosend": { "type": "http", "url": "https://mcp.okaytosend.com" }
+  }
+}

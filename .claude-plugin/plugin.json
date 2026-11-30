@@ -1,0 +1,20 @@
+{
+  "name": "okaytosend",
+  "description": "Check every marketing email before it sends, against built-in rules and your company's own documents. HOLD or CLEAR, with evidence.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Okaytosend",
+    "url": "https://okaytosend.com"
+  },
+  "homepage": "https://okaytosend.com/docs",
+  "repository": "https://github.com/JoodasCode/okaytosend-claude",
+  "keywords": [
+    "email",
+    "marketing",
+    "fact-check",
+    "compliance",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://okaytosend.com/legal/privacy",
+  "license": "MIT"
+}
