@@ -1,0 +1,7 @@
+{
+  "name": "okaytosend",
+  "version": "0.1.0",
+  "mcpServers": {
+    "okaytosend": { "httpUrl": "https://mcp.okaytosend.com" }
+  }
+}

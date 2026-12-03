@@ -2,9 +2,9 @@
 
 # Okaytosend for Claude
 
-**The check your agent runs before it sends a marketing email.**
+**The verification layer for AI-written marketing email.**
 
-A wrong price, date or rate in an email goes to everyone on the list. This plugin gives Claude Code and Cowork one job before any send: check the exact email against your own documents and a set of built-in marketing rules, and stop if something is wrong.
+A wrong price, date or rate in an email goes to everyone on the list. Okaytosend checks every price, date and offer in the email against your own pages and files, opens every link, checks the calendar and the discount maths, and stops the email when something is wrong, quoting the line that proves it. This plugin gives Claude Code and Cowork that check before any send. The same server works in Cursor, Codex, Cline, Gemini CLI and any other MCP client.
 
 ## What happens
 
@@ -37,6 +37,30 @@ In Claude Code:
 ```
 
 Then type `/mcp`, choose **okaytosend**, and sign in. Free accounts get 25 checks a month; no card needed.
+
+## Other MCP clients
+
+The server is remote at `https://mcp.okaytosend.com` (Streamable HTTP). People sign in through the browser with OAuth; unattended agents pass a workspace key as `Authorization: Bearer ots_live_...`.
+
+- **Claude:** Settings, Connectors, Add custom connector, then paste `https://mcp.okaytosend.com`.
+- **Claude Code without the plugin:** `claude mcp add --transport http okaytosend https://mcp.okaytosend.com`
+- **Cursor:** add `"okaytosend": { "url": "https://mcp.okaytosend.com" }` under `mcpServers` in `~/.cursor/mcp.json`.
+- **Codex CLI (0.147.0 or later):** `codex mcp add okaytosend --url https://mcp.okaytosend.com`, then `codex mcp login okaytosend`.
+- **Gemini CLI:** `gemini extensions install https://github.com/JoodasCode/okaytosend-plugin`
+- **Cline:** see [llms-install.md](llms-install.md).
+
+Full steps for each client: [okaytosend.com/docs/connect](https://okaytosend.com/docs/connect).
+
+## Tools
+
+| Tool | What it does |
+| --- | --- |
+| `check_email` | Verifies one email (subject, preview text, sender, HTML or text) and returns the verdict with every problem and its evidence |
+| `get_check` | Reads a saved check, as a summary or the full report |
+| `get_latest_check` | Reads the verdict on the latest test send to a project's check address |
+| `list_projects` | Lists the brands, clients or campaigns in the workspace with their sources |
+| `get_project` | Shows a project's sources and the facts kept from each |
+| `add_source` | Keeps a public page or a PDF, Word, Excel or CSV file as a source |
 
 ## Use it
 
