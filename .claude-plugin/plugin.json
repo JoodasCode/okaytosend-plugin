@@ -1,6 +1,6 @@
 {
   "name": "okaytosend",
-  "description": "Verifies every price, date and offer in a marketing email against your own documents, and catches dead links and stray merge tags, before Claude sends it.",
+  "description": "The pre-send check for AI-written email. Verifies every price, date and offer in a marketing email against your own documents, and catches dead links and stray merge tags, before Claude sends it.",
   "version": "0.1.0",
   "author": {
     "name": "Okaytosend",

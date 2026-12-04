@@ -1,6 +1,6 @@
 ---
 name: check-before-sending
-description: Check a marketing or customer email with Okaytosend before it is sent or scheduled. It brings the facts the email relies on from the company's own documents, then gets HOLD or CLEAR with evidence. Use before any send or schedule through Gmail, Outlook, Klaviyo, Mailchimp, HubSpot, Braze, Customer.io or another email tool, and whenever the user asks to check an email.
+description: The pre-send check for AI-written email. Use when writing, drafting or editing a marketing, launch, sale, newsletter or customer email that states prices, rates, dates, deadlines, offers, codes or plan names; before any send or schedule through Gmail, Outlook, Klaviyo, Mailchimp, HubSpot, Braze, Customer.io, Resend, Loops or another email tool; and whenever the user asks to check, proof or review an email. Okaytosend compares the email with the company's own documents and answers HOLD or CLEAR with evidence.
 ---
 
 # Check before sending

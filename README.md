@@ -2,7 +2,7 @@
 
 # Okaytosend for Claude
 
-**The verification layer for AI-written marketing email.**
+**The pre-send check for AI-written email.**
 
 A wrong price, date or rate in an email goes to everyone on the list. Okaytosend checks every price, date and offer in the email against your own pages and files, opens every link, checks the calendar and the discount maths, and stops the email when something is wrong, quoting the line that proves it. This plugin gives Claude Code and Cowork that check before any send. The same server works in Cursor, Codex, Cline, Gemini CLI and any other MCP client.
 
