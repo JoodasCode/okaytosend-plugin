@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (5 December 2026)
+
+- The icon file is gone from the plugin. The README shows the icon from okaytosend.com instead, and the directory listing keeps its own.
+
 ## 0.1.2 (5 December 2026)
 
 - The description leads with the claims it checks (prices, terms and promises against your own pages), not the built-in rules, and says "your agent" rather than Claude alone.

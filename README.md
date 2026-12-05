@@ -1,4 +1,4 @@
-<p align="left"><img src=".claude-plugin/icon.png" width="72" alt="Okaytosend"></p>
+<p align="left"><img src="https://okaytosend.com/icon-192.png" width="72" alt="Okaytosend"></p>
 
 # Okaytosend for Claude
 

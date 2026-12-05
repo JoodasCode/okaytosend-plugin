@@ -1,7 +1,7 @@
 {
   "name": "okaytosend",
   "description": "The pre-send check for AI-written email: checks every price, term and promise in a marketing email against your own pages and documents before your agent sends it.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": {
     "name": "Okaytosend",
     "url": "https://okaytosend.com"
