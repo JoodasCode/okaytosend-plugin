@@ -10,7 +10,7 @@
     {
       "name": "okaytosend",
       "source": "./",
-      "description": "The pre-send check for AI-written email: every marketing email checked against built-in rules and your company's own documents before it sends.",
+      "description": "The pre-send check for AI-written email: checks every price, term and promise in a marketing email against your own pages and documents before your agent sends it.",
       "license": "MIT"
     }
   ]

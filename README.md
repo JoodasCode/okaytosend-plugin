@@ -4,7 +4,7 @@
 
 **The pre-send check for AI-written email.**
 
-A wrong price, date or rate in an email goes to everyone on the list. Okaytosend checks every price, date and offer in the email against your own pages and files, opens every link, checks the calendar and the discount maths, and stops the email when something is wrong, quoting the line that proves it. This plugin gives Claude Code and Cowork that check before any send. The same server works in Cursor, Codex, Cline, Gemini CLI and any other MCP client.
+A wrong price, rate or promise in an email goes to everyone on the list. Okaytosend checks each claim in the email (prices, rates, terms, promises, dates and offers) against your own pages and files. It also runs built-in rules for links, merge tags and discount maths. When something is wrong it stops the email and quotes the line that proves it. This plugin gives Claude Code and Cowork that check before any send. The same server works in Codex, Cursor, ChatGPT, Cline, Gemini CLI and any other MCP client, and the same check runs from a terminal with `npx okaytosend` or `pip install okaytosend`.
 
 ## What happens
 

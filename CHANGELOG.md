@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 (5 December 2026)
+
+- The description leads with the claims it checks (prices, terms and promises against your own pages), not the built-in rules, and says "your agent" rather than Claude alone.
+- The README names every way in: Codex, Cursor, ChatGPT, Cline, Gemini CLI, any MCP client, and the command line on npm and PyPI.
+
 ## 0.1.1 (5 December 2026)
 
 - The README says which AI model writes the comparison (Anthropic's Claude Haiku through OpenRouter's EU endpoint) and who runs it.

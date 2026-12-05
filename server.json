@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.JoodasCode/okaytosend",
   "title": "Okaytosend",
-  "description": "Verifies marketing emails against your own pages and files before an AI agent sends them",
-  "version": "1.0.0",
+  "description": "The pre-send check for AI-written email: claims checked against your pages before an agent sends",
+  "version": "1.0.1",
   "websiteUrl": "https://okaytosend.com/docs/connect",
   "icons": [
     { "src": "https://okaytosend.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
