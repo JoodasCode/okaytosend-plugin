@@ -72,11 +72,11 @@ Claude uses the `check-before-sending` skill when it is about to send or schedul
 
 ## Which AI writes the answer
 
-Okaytosend's own code runs the built-in rules (merge tags, dead links, dates, discount maths, unsubscribe). To compare the email's claims with your documents, Okaytosend sends the email and the relevant source text to another AI model, which writes the comparison: **Anthropic's Claude Haiku**, run through **OpenRouter**'s EU endpoint on an EU provider (such as Google Cloud Vertex AI), with zero data retention. Okaytosend runs the check; Anthropic, OpenRouter and the provider don't keep the content or train on it. The full list of companies that handle your data is at [okaytosend.com/legal/sub-processors](https://okaytosend.com/legal/sub-processors).
+Okaytosend's own code runs the built-in rules (merge tags, dead links, dates, discount maths, unsubscribe). To compare the email's claims with your documents, Okaytosend sends the email and the relevant source text to another AI model, which writes the comparison: **Anthropic's Claude Haiku**, run through **OpenRouter** on a provider such as Google Cloud Vertex AI, with zero data retention. Okaytosend runs the check; Anthropic, OpenRouter and the provider don't keep the content or train on it. The full list of companies that handle your data is at [okaytosend.com/legal/sub-processors](https://okaytosend.com/legal/sub-processors).
 
 ## Your documents stay with you
 
-The lines Claude passes with a check are used for that check and never kept. The quoted lines a finding rests on stay in the check's result for your workspace's retention setting, which can be "right after the check". The model keeps nothing: every check runs in the EU with zero data retention. Details: [what each check keeps](https://okaytosend.com/security).
+The lines Claude passes with a check are used for that check and never kept. The quoted lines a finding rests on stay in the check's result for your workspace's retention setting, which can be "right after the check". The model keeps nothing: every check runs with zero data retention. Details: [what each check keeps](https://okaytosend.com/security).
 
 ## Help
 
