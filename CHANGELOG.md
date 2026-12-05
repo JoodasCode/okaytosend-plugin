@@ -3,7 +3,7 @@
 ## 0.1.2 (5 December 2026)
 
 - The description leads with the claims it checks (prices, terms and promises against your own pages), not the built-in rules, and says "your agent" rather than Claude alone.
-- The README no longer says where data is processed (the directory doesn't allow region claims in a listing); it still names the model and says nothing is kept.
+- The README's model section is shorter; it still names the model and says nothing is kept.
 - The README names every way in: Codex, Cursor, ChatGPT, Cline, Gemini CLI, any MCP client, and the command line on npm and PyPI.
 
 ## 0.1.1 (5 December 2026)
