@@ -31,11 +31,11 @@ Your agent writes the email. Okaytosend checks every price, rate, date and promi
 
 <table align="center">
 <tr>
-<td align="center" width="96"><img src="https://okaytosend.com/github/logo-claude.png" width="28" height="28" alt=""><br><sub><b>Claude</b></sub></td>
-<td align="center" width="96"><img src="https://okaytosend.com/github/logo-claude.png" width="28" height="28" alt=""><br><sub><b>Claude Code</b></sub></td>
-<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-codex-dark.png"><img src="https://okaytosend.com/github/logo-codex.png" width="28" height="28" alt=""></picture><br><sub><b>Codex</b></sub></td>
-<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-cursor-dark.png"><img src="https://okaytosend.com/github/logo-cursor.png" width="28" height="28" alt=""></picture><br><sub><b>Cursor</b></sub></td>
-<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-chatgpt-dark.png"><img src="https://okaytosend.com/github/logo-chatgpt.png" width="28" height="28" alt=""></picture><br><sub><b>ChatGPT</b></sub></td>
+<td align="center" width="96"><img src="https://okaytosend.com/github/logo-claude.svg" width="28" height="28" alt=""><br><sub><b>Claude</b></sub></td>
+<td align="center" width="96"><img src="https://okaytosend.com/github/logo-claude.svg" width="28" height="28" alt=""><br><sub><b>Claude Code</b></sub></td>
+<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-codex-dark.svg"><img src="https://okaytosend.com/github/logo-codex.svg" width="28" height="28" alt=""></picture><br><sub><b>Codex</b></sub></td>
+<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-cursor-dark.svg"><img src="https://okaytosend.com/github/logo-cursor.svg" width="28" height="28" alt=""></picture><br><sub><b>Cursor</b></sub></td>
+<td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-chatgpt-dark.svg"><img src="https://okaytosend.com/github/logo-chatgpt.svg" width="28" height="28" alt=""></picture><br><sub><b>ChatGPT</b></sub></td>
 </tr>
 <tr>
 <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-googlegemini-dark.svg"><img src="https://okaytosend.com/github/logo-googlegemini.svg" width="28" height="28" alt=""></picture><br><sub><b>Gemini CLI</b></sub></td>
@@ -94,16 +94,16 @@ Your first 3 checks need no key, and nothing is kept. Want a bad email to practi
 
 | | You use | Set it up |
 | :---: | --- | --- |
-| <img src="https://okaytosend.com/github/logo-claude.png" width="17" alt=""> | **Claude Code** | `/plugin marketplace add JoodasCode/okaytosend-plugin`<br>`/plugin install okaytosend@okaytosend`<br>Then `/mcp`, choose **okaytosend**, sign in |
-| <img src="https://okaytosend.com/github/logo-claude.png" width="17" alt=""> | **Claude** (app or web) | Settings → Connectors → Add custom connector → `https://mcp.okaytosend.com` |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-codex-dark.png"><img src="https://okaytosend.com/github/logo-codex.png" width="17" alt=""></picture> | **Codex** | `codex mcp add okaytosend --url https://mcp.okaytosend.com`<br>`codex mcp login okaytosend` |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-cursor-dark.png"><img src="https://okaytosend.com/github/logo-cursor.png" width="17" alt=""></picture> | **Cursor** | `"okaytosend": { "url": "https://mcp.okaytosend.com" }` under `mcpServers` in `~/.cursor/mcp.json` |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-chatgpt-dark.png"><img src="https://okaytosend.com/github/logo-chatgpt.png" width="17" alt=""></picture> | **ChatGPT** | Plugins → **+** → Add custom MCP server → `https://mcp.okaytosend.com` |
+| <img src="https://okaytosend.com/github/logo-claude.svg" width="17" alt=""> | **Claude Code** | `/plugin marketplace add JoodasCode/okaytosend-plugin`<br>`/plugin install okaytosend@okaytosend`<br>Then `/mcp`, choose **okaytosend**, sign in |
+| <img src="https://okaytosend.com/github/logo-claude.svg" width="17" alt=""> | **Claude** (app or web) | Settings → Connectors → Add custom connector → `https://mcp.okaytosend.com` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-codex-dark.svg"><img src="https://okaytosend.com/github/logo-codex.svg" width="17" alt=""></picture> | **Codex** | `codex mcp add okaytosend --url https://mcp.okaytosend.com`<br>`codex mcp login okaytosend` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-cursor-dark.svg"><img src="https://okaytosend.com/github/logo-cursor.svg" width="17" alt=""></picture> | **Cursor** | `"okaytosend": { "url": "https://mcp.okaytosend.com" }` under `mcpServers` in `~/.cursor/mcp.json` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-chatgpt-dark.svg"><img src="https://okaytosend.com/github/logo-chatgpt.svg" width="17" alt=""></picture> | **ChatGPT** | Plugins → **+** → Add custom MCP server → `https://mcp.okaytosend.com` |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-googlegemini-dark.svg"><img src="https://okaytosend.com/github/logo-googlegemini.svg" width="17" alt=""></picture> | **Gemini CLI** | `gemini extensions install https://github.com/JoodasCode/okaytosend-plugin` |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-cline-dark.svg"><img src="https://okaytosend.com/github/logo-cline.svg" width="17" alt=""></picture> | **Cline** | See [llms-install.md](llms-install.md) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-modelcontextprotocol-dark.svg"><img src="https://okaytosend.com/github/logo-modelcontextprotocol.svg" width="17" alt=""></picture> | **Any MCP client** | `https://mcp.okaytosend.com`: Streamable HTTP, sign in with OAuth, or send a key as `Authorization: Bearer ots_live_...` |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-terminal-dark.png"><img src="https://okaytosend.com/github/logo-terminal.png" width="17" alt=""></picture> | **Terminal or CI** | `npx okaytosend check email.html`, or `pip install okaytosend` |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-terminal-dark.png"><img src="https://okaytosend.com/github/logo-terminal.png" width="17" alt=""></picture> | **Your own code** | `POST https://okaytosend.com/api/v1/checks`, or `import { Okaytosend } from "okaytosend"` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-terminal-dark.svg"><img src="https://okaytosend.com/github/logo-terminal.svg" width="17" alt=""></picture> | **Terminal or CI** | `npx okaytosend check email.html`, or `pip install okaytosend` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://okaytosend.com/github/logo-terminal-dark.svg"><img src="https://okaytosend.com/github/logo-terminal.svg" width="17" alt=""></picture> | **Your own code** | `POST https://okaytosend.com/api/v1/checks`, or `import { Okaytosend } from "okaytosend"` |
 
 After the 3 free tries, `npx okaytosend login` opens your browser and the command keeps a key of its own. A free account gets **25 checks a month** with no card. Every client step by step: [okaytosend.com/docs/connect](https://okaytosend.com/docs/connect).
 
