@@ -1,9 +1,9 @@
 # Try it on a bad email
 
-`winter-sale.html` is a marketing email from Northwind Rail, a train company we made up. Its marketing team was in a hurry. `fares.md` is what the fare terms actually say.
+`winter-sale.txt` is a marketing email from Northwind Rail, a train company we made up. Its marketing team was in a hurry. `fares.md` is what the fare terms actually say.
 
 ```bash
-npx okaytosend check examples/winter-sale.html \
+npx okaytosend check examples/winter-sale.txt \
   --subject "Winter Fare Sale: kids go free" \
   --from-name "Northwind Rail" --source examples/fares.md
 ```

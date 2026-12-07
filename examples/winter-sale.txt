@@ -1,0 +1,13 @@
+Hi {{first_name}},
+
+The Winter Fare Sale is here
+
+London to Edinburgh for £30 (usually £40).
+
+Kids travel free on every route, weekends included.
+
+Book by Sunday 14 December 2026. After that, the sale's gone (like the snack trolley).
+
+Book now: https://northwind-rail.example/sale
+
+Northwind Rail · Unsubscribe: https://northwind-rail.example/unsubscribe
